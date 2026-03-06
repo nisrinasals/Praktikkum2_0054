@@ -19,7 +19,7 @@ class SimpleStateless extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFFF0F4F8),
-      body: Container(),
+      body: Container(width: double.infinity, decoration: BoxDecoration()),
     );
   }
 }
