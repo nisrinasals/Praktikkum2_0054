@@ -5,3 +5,5 @@ class CounterManager extends StatefulWidget {
   @override
   State<CounterManager> createState() => _CounterManagerState();
 }
+
+class _CounterManagerState extends State<CounterManager> {}
