@@ -15,4 +15,8 @@ class _CounterManagerState extends State<CounterManager> {
 
 class SimpleStateless extends StatelessWidget {
   const SimpleStateless({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold();
+  }
 }
