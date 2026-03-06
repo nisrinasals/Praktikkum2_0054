@@ -17,6 +17,6 @@ class SimpleStateless extends StatelessWidget {
   const SimpleStateless({super.key});
   @override
   Widget build(BuildContext context) {
-    return Scaffold();
+    return Scaffold(backgroundColor: const Color(0xFFF0F4F8));
   }
 }
