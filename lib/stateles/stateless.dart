@@ -69,6 +69,22 @@ class SimpleStateless extends StatelessWidget {
                 ),
               ],
             ),
+            Column(
+              children: [
+                Text(
+                  "Praktikum 2",
+                  style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                ),
+                Text(
+                  "Test",
+                  style: TextStyle(
+                    fontSize: 10,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.blueGrey.shade300,
+                  ),
+                ),
+              ],
+            ),
             Container(
               decoration: BoxDecoration(
                 color: Colors.white,
