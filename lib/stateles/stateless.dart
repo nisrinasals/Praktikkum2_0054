@@ -52,6 +52,21 @@ class SimpleStateless extends StatelessWidget {
                     color: Color.fromARGB(255, 70, 70, 70),
                   ),
                 ),
+                ElevatedButton(
+                  onPressed: null,
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.blueGrey.shade400,
+                    foregroundColor: Colors.white,
+                    elevation: 0,
+                    padding: const EdgeInsets.symmetric(horizontal: 30),
+                    shape: CircleBorder(),
+                  ),
+                  child: Icon(
+                    Icons.settings,
+                    size: 30,
+                    color: Color.fromARGB(255, 70, 70, 70),
+                  ),
+                ),
               ],
             ),
           ],
