@@ -102,6 +102,11 @@ class SimpleStateless extends StatelessWidget {
                   horizontal: 60,
                   vertical: 40,
                 ),
+                child: Image.asset(
+                  "public/images/images.jpg",
+                  width: 200,
+                  height: 200,
+                ),
               ),
             ),
           ],
