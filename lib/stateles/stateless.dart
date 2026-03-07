@@ -85,6 +85,7 @@ class SimpleStateless extends StatelessWidget {
                 ),
               ],
             ),
+            const SizedBox(height: 50),
             Container(
               decoration: BoxDecoration(
                 color: Colors.white,
@@ -109,6 +110,7 @@ class SimpleStateless extends StatelessWidget {
                 ),
               ),
             ),
+            const SizedBox(height: 50),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
