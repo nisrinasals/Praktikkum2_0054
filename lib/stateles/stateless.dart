@@ -81,6 +81,12 @@ class SimpleStateless extends StatelessWidget {
                   ),
                 ],
               ),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 60,
+                  vertical: 40,
+                ),
+              ),
             ),
           ],
         ),
