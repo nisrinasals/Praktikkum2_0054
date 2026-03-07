@@ -112,7 +112,7 @@ class SimpleStateless extends StatelessWidget {
             ),
             const SizedBox(height: 50),
             Row(
-              mainAxisAlignment: MainAxisAlignment.center,
+              mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
                 ElevatedButton(
                   onPressed: () {},
@@ -121,7 +121,7 @@ class SimpleStateless extends StatelessWidget {
                     foregroundColor: Colors.white,
                     elevation: 0,
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 30,
+                      horizontal: 50,
                       vertical: 15,
                     ),
                     shape: RoundedRectangleBorder(
@@ -130,6 +130,24 @@ class SimpleStateless extends StatelessWidget {
                   ),
                   child: const Row(
                     children: [SizedBox(width: 8), Text("Cancel")],
+                  ),
+                ),
+                ElevatedButton(
+                  onPressed: () {},
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.blue.shade900,
+                    foregroundColor: Colors.white,
+                    elevation: 0,
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 50,
+                      vertical: 15,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadiusGeometry.circular(35),
+                    ),
+                  ),
+                  child: const Row(
+                    children: [SizedBox(width: 8), Text("Save")],
                   ),
                 ),
               ],
