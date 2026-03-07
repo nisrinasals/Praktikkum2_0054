@@ -69,22 +69,28 @@ class SimpleStateless extends StatelessWidget {
                 ),
               ],
             ),
-            Column(
-              children: [
-                Text(
-                  "Praktikum 2",
-                  style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
-                ),
-                Text(
-                  "Test",
-                  style: TextStyle(
-                    fontSize: 10,
-                    fontWeight: FontWeight.bold,
-                    color: Colors.blueGrey.shade300,
+            const SizedBox(height: 50),
+            Padding(
+              padding: EdgeInsetsGeometry.symmetric(horizontal: 50),
+              child: Column(
+                children: [
+                  Text(
+                    "Cat",
+                    style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold),
                   ),
-                ),
-              ],
+                  Text(
+                    "The cat (Felis catus), also called domestic cat and house cat, is a small carnivorous mammal.",
+                    textAlign: TextAlign.justify,
+                    style: TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.blueGrey,
+                    ),
+                  ),
+                ],
+              ),
             ),
+
             const SizedBox(height: 50),
             Container(
               decoration: BoxDecoration(
@@ -110,7 +116,7 @@ class SimpleStateless extends StatelessWidget {
                 ),
               ),
             ),
-            const SizedBox(height: 50),
+            const SizedBox(height: 120),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
@@ -149,6 +155,20 @@ class SimpleStateless extends StatelessWidget {
                   child: const Row(
                     children: [SizedBox(width: 8), Text("Save")],
                   ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 50),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceAround,
+              children: [
+                Text(
+                  "20230140054",
+                  style: TextStyle(fontSize: 15, color: Colors.blueGrey),
+                ),
+                Text(
+                  "Nisrina Salsabila Hikmawan",
+                  style: TextStyle(fontSize: 15, color: Colors.blueGrey),
                 ),
               ],
             ),
