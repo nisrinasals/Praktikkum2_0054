@@ -25,8 +25,36 @@ class SimpleStateless extends StatelessWidget {
           gradient: LinearGradient(
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
-            colors: [Colors.blue.shade50, const Color(0xFFE6E9EF)],
+            colors: [
+              Colors.blue.shade50,
+              const Color.fromRGBO(230, 233, 239, 1),
+            ],
           ),
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                ElevatedButton(
+                  onPressed: null,
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.blueGrey.shade400,
+                    foregroundColor: Colors.white,
+                    elevation: 0,
+                    padding: const EdgeInsets.symmetric(horizontal: 30),
+                    shape: CircleBorder(),
+                  ),
+                  child: Icon(
+                    Icons.arrow_back,
+                    size: 30,
+                    color: Color.fromARGB(255, 70, 70, 70),
+                  ),
+                ),
+              ],
+            ),
+          ],
         ),
       ),
     );
